@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.VoxErase/voxerase-audio-provenance-mcp",
+  "title": "VoxErase Audio Provenance, C2PA, LUFS & ACX MCP",
+  "description": "100% local audio & MP4 forensics MCP: C2PA/AI tags, BS.1770-4 LUFS, ACX 6-gate & Fake-FLAC check.",
+  "version": "1.0.0",
+  "websiteUrl": "https://voxerase.com/tools/c2pa-metadata-inspector/",
+  "repository": {
+    "url": "https://github.com/VoxErase/voxerase-audio-provenance-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "voxerase-audio-provenance-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

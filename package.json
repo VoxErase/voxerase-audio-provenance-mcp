@@ -1,0 +1,60 @@
+{
+  "name": "voxerase-audio-provenance-mcp",
+  "version": "1.0.0",
+  "description": "Zero-cost 100% local MCP server for C2PA/JUMBF & AI audio tag inspection (Suno, Udio, ElevenLabs), ITU-R BS.1770-4 LUFS & Audible ACX 6-gate QA, <-80 dBFS OBS noise-gate detection, and 12/16 kHz Nyquist shelf & Fake-FLAC verification.",
+  "mcpName": "io.github.VoxErase/voxerase-audio-provenance-mcp",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "VoxErase",
+    "url": "https://voxerase.com/"
+  },
+  "homepage": "https://voxerase.com/tools/c2pa-metadata-inspector/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoxErase/voxerase-audio-provenance-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VoxErase/voxerase-audio-provenance-mcp/issues",
+    "email": "support@voxerase.com"
+  },
+  "bin": {
+    "voxerase-audio-provenance-mcp": "./bin/cli.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "glama.json",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node ./test/verify-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "audio",
+    "c2pa",
+    "jumbf",
+    "lufs",
+    "acx",
+    "audiobook",
+    "flac",
+    "spectrogram",
+    "suno",
+    "elevenlabs",
+    "voxerase"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  }
+}
