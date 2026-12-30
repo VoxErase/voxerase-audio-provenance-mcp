@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.VoxErase/voxerase-audio-provenance-mcp",
   "title": "VoxErase Audio Provenance, C2PA, LUFS & ACX MCP",
   "description": "100% local audio & MP4 forensics MCP: C2PA/AI tags, BS.1770-4 LUFS, ACX 6-gate & Fake-FLAC check.",
